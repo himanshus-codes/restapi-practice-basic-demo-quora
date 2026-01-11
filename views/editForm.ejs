@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Post </title>
+</head>
+<body>
+    <h2>Edit Your Post</h2>
+    <p>Post id : <%= post.id %></p>
+    <p>Post username : @<%=post.username %></p>
+    <Form method="post" action = "/posts/<%=post.id%>?__method=PATCH">
+    <textarea name="content" placeholder="write new post content"><%= post.content %></textarea><br>
+    <button>Submit editted post</button>
+    </Form>
+</body>
+</html>
